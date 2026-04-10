@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas 5 - Multimedia HTML - TI UMY</title>
+    <!-- Menghubungkan ke file CSS eksternal -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link href="[https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Lobster+Two:wght@700&display=swap](https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Lobster+Two:wght@700&display=swap)" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Ghea Indrawari</h1>
+            <p class="identity">Nama: Beby ayu verananda | NIM: 20240140246 | TI UMY</p>
+        </header>
+
+        <section id="image-section">
+            <h2>📸 Picture Ghea</h2>
+            <div class="image-grid">
+                <div class="media-card">
+                    <img id="profile-img" src="1000X.jpg" alt="Foto Profil Kreatif">
+                    <button onclick="showAlert('image')">Detail Gambar</button>
+                </div>
+            </div>
+        </section>
+
+        <section id="video-section">
+            <h2>🎥 Video Ghea</h2>
+            <div class="media-card">
+                <video controls poster="[https://via.placeholder.com/800x450/e4aec5/ffffff?text=Video+Poster](https://via.placeholder.com/800x450/e4aec5/ffffff?text=Video+Poster)">
+                    <source src="Ghea.mp4" type="video/mp4">
+
+                </video>
+            </div>
+        </section>
+
+        <section id="audio-section">
+            <h2>🎵 Music    </h2>
+            <div class="media-card">
+                <p style="margin-bottom: 10px; font-weight: 600;">Lagu Ghea 1000x</p>
+                <audio controls>
+                    <source src="ghea.mp3" type="audio/mpeg">
+                </audio>
+                <p> Lagu "1000x" dari Ghea Indrawari bermakna tentang rasa syukur, penerimaan diri, dan menghargai hubungan yang sederhana namun tulus. Lagu ini berkisah tentang seseorang yang berhenti membandingkan pasangannya dengan orang lain, dan menyadari bahwa cinta yang setia jauh lebih berharga daripada kesempurnaan semu.</p>
+            </div>
+        </section>
+
+        <footer>
+            &copy; 2024 Teknologi Informasi Universitas Muhammadiyah Yogyakarta
+        </footer>
+    </div>
+
+    <!-- Menghubungkan ke file JavaScript eksternal -->
+    <script src="script.js"></script>
+</body>
+</html>
